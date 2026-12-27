@@ -86,7 +86,7 @@ plugins:
   - redirects:
       redirect_maps:
         'events/kcd/README.md': https://kcd.cloud-native-romandy.ch/
-        'privacy-policy.md': policies/1_privacy-policy/README.md
+        'privacy-policy.md': governance/policies/1_privacy-policy.md
 
 
 # Markdown
